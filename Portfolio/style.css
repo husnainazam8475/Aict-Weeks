@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    scroll-behavior: smooth;}
+
+body{
+    overflow-x: hidden;
+
+}
+
+header
+{
+background-color: beige;
+height: 60px;
+max-width: 100%;
+display: flex;
+align-items:center;
+justify-content: space-between;
+}
+#main-nav{
+    position: sticky;
+
+}
+h1
+{
+font-weight: normal;
+}
+a {
+    font-family: sans-serif;
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+    padding: 10px;
+}
+a:hover{
+text-decoration: underline;
+}
+ul
+{
+    list-style: none;
+}
+
+#home
+{ 
+    margin: 0px;
+    padding: 0px;
+    height: 620px;
+    max-width: 100%;
+    background-color: beige;
+}
+#home h2{
+    position: relative;
+    top: 250px;
+    left: 120px;
+    margin: 0px;
+    font-size: 30px;
+}
+#home h1{
+    margin: 0px;
+    position: relative;
+    top: 250px;
+    left: 120px;
+    font-size: 55px;
+    font-weight: bolder;
+}
+#home img{
+    margin: 0px;
+    padding: 0px;
+    height: 70%;
+    width: 35%;
+    border-radius: 40px;
+    position: relative;
+    left: 900px;
+}
+#about {
+background-color: aqua;
+height: 620px;
+width: 100%;
+}
+#about h1{
+
+    margin: 0px;
+    position: relative;
+    top: 100px;
+    left: 120px;
+    font-size: 55px;
+    font-weight: bolder;
+    font-family: sans-serif;
+    width: 100%;
+}
+#about p{
+    margin: 0px;
+    position: relative;
+    top: 110px;
+    left: 120px;
+    font-size: 30px;
+    font-family: sans-serif;
+}
+#para{
+    width: 420px;
+}
+#services
+{
+background-color: grey;
+height: 620px; ;
+}
+#Contact
+{
+background-color: rgb(114, 84, 84);
+height: 620px; ;
+}
+#contactme h1{
+    margin: 0px;
+    position: relative;
+    top: 100px;
+    left: 120px;
+    font-size: 45px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+
+#phone h1{
+    margin: 0px;
+    position: relative;
+    top: 105px;
+    left: 120px;
+    font-size: 30px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+#phone p{
+    margin: 0px;
+    position: relative;
+    top: 110px;
+    left: 120px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+#gmail h1{
+    margin: 0px;
+    position: relative;
+    top: 115px;
+    left: 120px;
+    font-size: 30px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+#gmail p{
+    margin: 0px;
+    position: relative;
+    top: 120px;
+    left: 120px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+#box1
+{
+position: relative;
+padding: 30px;
+background-color: white;
+border-radius: 20px;
+height: 350px;
+width: 300px;
+left: 50px;
+top: 120px; 
+
+}
+#box2
+{
+    position: relative;
+    background-color: white;
+    padding: 30px;
+    padding: 30px;
+    border-radius: 20px;
+    height: 350px;
+    width: 300px;
+    left: 420px;
+    bottom: 228px;
+}
+#box3{
+    position: relative;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    height: 350px;
+    width: 300px;
+    left: 800px;
+    bottom: 575px;
+}
+#box4{
+    position: relative;
+    padding: 30px;
+background-color: white;
+    border-radius: 20px;
+    height: 350px;
+    width: 300px;
+    left: 1170px;
+    bottom: 920px;
+}
+#services h1{
+    font-size: larger;
+}
